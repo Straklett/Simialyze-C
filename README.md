@@ -20,4 +20,6 @@ Una vez finalizada la instalación, activa el entorno virtual escribiendo la ins
 py simialyze-c-v9.py 
 Con esto el programa debería ejecutarse y estar listo para trabajar.
 
+NOTA IMPORTANTE: Para que el el software identifique la columna con los ítems, ésta debe titularse "Item" como en el ejemplo. No importa su ubicación, pero debe tener ese nombre como título.
+
 Te recomendamos crear una carpeta donde colocar tus bases de datos (siempre en .xlsx) y como directorio de exportación, pues cada análisis generará un archivo nuevo y, aunque contiene marcas para identificarlo, es más fácil trabajar cuando todo está or
